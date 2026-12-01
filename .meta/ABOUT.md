@@ -2,18 +2,18 @@
 
 # Milestone V2
 
-- [ ] 移除所有存在潜在侵权的副本
+- [ ] Remove all copies with potential copyright infringement
 
 # Milestone V1
 
-- [ ] 整理当前系统下目录文件，将已收录书籍的原链接添加到目录中
+- [ ] Organize the current directory files and add the original source links of archived books to the catalog
 
 - [ ] [E-Books](https://github.com/kiner-shah/E-Books)
 
-- [ ] 将 https://github.com/oneforce/book-warehouse 中的内容收录进来
+- [ ] Incorporate the contents from https://github.com/oneforce/book-warehouse
 
-- [ ] 归档 http://books.goalkicker.com/ 中涉及的书籍
+- [ ] Archive the books listed at http://books.goalkicker.com/
 
-- [ ] 归档 https://github.com/dariubs/GoBooks 中的内容
+- [ ] Archive the contents from https://github.com/dariubs/GoBooks
 
-- [ ] 归档 https://github.com/rohanchikorde/Data-Science-books
+- [ ] Archive https://github.com/rohanchikorde/Data-Science-books

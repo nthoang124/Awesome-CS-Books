@@ -1,58 +1,56 @@
 ![](https://user-images.githubusercontent.com/5803001/37886888-d361e980-30f0-11e8-913b-6fbfce98ab77.jpeg)
 
-[中文版本](./README.md) | [English Version](./README-en.md)
-
 # [Awesome CS Books Warehouse](https://parg.co/UpB)
 
-`Copyright © 王下邀月熊` [![Awesome](https://parg.co/UvS)](https://parg.co/UpB)
+`Copyright © Chevalier` [![Awesome](https://parg.co/UvS)](https://parg.co/UpB)
 
-[Awesome CS Books Warehouse](https://parg.co/UpB) 是 [Awesome-Coder](https://github.com/wx-chevalier/Awesome-Coder) 系列的重要组成，笔者阅读/收集的优秀计算机科学与技术领域相关的书籍归档，以 {年份}-{作者}-{书名}-{版本} 方式命名文件。阅读书籍永远是最为系统的学习方式，能够帮助我们缓解过于碎片化带来的技能不连贯性与片面性；本仓库以 IT CS 相关书籍为主，同时也会包含一些著名的、有价值的公开课程，对于书籍归档的原则请参考笔者的 [IT 知识图谱与技术路线](https://wx-chevalier.github.io/home/#/perspective)。
+[Awesome CS Books Warehouse](https://parg.co/UpB) is an essential part of the [Awesome-Coder](https://github.com/wx-chevalier/Awesome-Coder) series, archiving outstanding books in computer science and technology read and collected by the author. Files are named following the convention `{Year}-{Author}-{Title}-{Edition}`. Reading books remains the most systematic way to learn, helping mitigate the fragmentation and narrow perspective caused by piecemeal study. This repository focuses primarily on IT and CS books, along with some well-known and valuable public courses. For the principles behind this book archive, please refer to the author's [IT Knowledge Graph & Tech Roadmap](https://wx-chevalier.github.io/home/#/perspective).
 
-为了保持对于原作者的尊重，目录条目中的链接都指向了发布网站/版权网站，所有非开源/非免费书籍皆以 :moneybag: 标识；笔者也使用 Git LFS 将部分书籍的 PDF 版本存放在了仓库目录下，方便读者取阅。**需要声明的是，所有的 PDF 文件皆来自网络，若有版权侵犯，请及时告知，笔者先予以道歉并会及时删除；本仓库中的文档仅用于技术共享与交流，请勿用于商业用途。** 对于阅读或者下载书籍过程中出现问题的，请参考 [Git LFS](https://git-lfs.github.com/) 或者 [Git CheatSheet](https://parg.co/UTd) 教程。
+Out of respect for the original authors, links in the catalog point to official publishing or copyright websites, and all non-open-source/paid books are marked with :moneybag:. Some books are also stored directly in this repository via Git LFS in PDF format for convenient access. **Disclaimer: All PDF files were collected from the internet. If any content infringes upon your copyright, please notify us immediately—we sincerely apologize and will remove it promptly. The documents in this repository are solely for technical sharing and learning; please do not use them for commercial purposes.** If you encounter issues reading or downloading books, please refer to the [Git LFS](https://git-lfs.github.com/) or [Git CheatSheet](https://parg.co/UTd) guides.
 
-如果您想快速了解某本书的内容，建议前往 [Awesome Digests](https://github.com/wx-chevalier/Awesome-CheatSheets/tree/master/Digests) 查看书摘。
+If you want a quick overview of a book's contents, check out [Awesome Digests](https://github.com/wx-chevalier/Awesome-CheatSheets/tree/master/Digests) for book summaries.
 
-# Home & More | 延伸阅读
+# Home & More
 
 ![](https://i.postimg.cc/59QVkFPq/image.png)
 
-您可以通过以下导航来在 Gitbook 中阅读笔者的系列文章，涵盖了技术资料归纳、编程语言与理论、Web 与大前端、服务端开发与基础架构、云计算与大数据、数据科学与人工智能、产品设计等多个领域：
+You can browse the author's series of articles on GitBook using the navigation links below, covering technical resource curation, programming languages and theory, web and frontend development, backend engineering and infrastructure, cloud computing and big data, data science and AI, product design, and more:
 
-- 知识体系：《[Awesome Lists | CS 资料集锦](https://ngte-al.gitbook.io/i/)》、《[Awesome CheatSheets | 速学速查手册](https://ngte-ac.gitbook.io/i/)》、《[Awesome Interviews | 求职面试必备](https://github.com/wx-chevalier/Awesome-Interviews)》、《[Awesome RoadMaps | 程序员进阶指南](https://github.com/wx-chevalier/Awesome-RoadMaps)》、《[Awesome MindMaps | 知识脉络思维脑图](https://github.com/wx-chevalier/Awesome-MindMaps)》、《[Awesome-CS-Books | 开源书籍（.pdf）汇总](https://github.com/wx-chevalier/Awesome-CS-Books)》
+- Knowledge Base: [Awesome Lists | CS Resource Collection](https://ngte-al.gitbook.io/i/), [Awesome CheatSheets | Quick Reference Guides](https://ngte-ac.gitbook.io/i/), [Awesome Interviews | Tech Interview Prep](https://github.com/wx-chevalier/Awesome-Interviews), [Awesome RoadMaps | Developer Growth Guide](https://github.com/wx-chevalier/Awesome-RoadMaps), [Awesome MindMaps | Knowledge Mind Maps](https://github.com/wx-chevalier/Awesome-MindMaps), [Awesome-CS-Books | Open-Source Books (.pdf) Archive](https://github.com/wx-chevalier/Awesome-CS-Books)
 
-- 编程语言：《[编程语言理论](https://ngte-pl.gitbook.io/i/)》、《[Java 实战](https://ngte-pl.gitbook.io/i/java/java)》、《[JavaScript 实战](https://ngte-pl.gitbook.io/i/javascript/javascript)》、《[Go 实战](https://ngte-pl.gitbook.io/i/go/go)》、《[Python 实战](https://ngte-pl.gitbook.io/i/python/python)》、《[Rust 实战](https://ngte-pl.gitbook.io/i/rust/rust)》
+- Programming Languages: [Programming Language Theory](https://ngte-pl.gitbook.io/i/), [Java in Action](https://ngte-pl.gitbook.io/i/java/java), [JavaScript in Action](https://ngte-pl.gitbook.io/i/javascript/javascript), [Go in Action](https://ngte-pl.gitbook.io/i/go/go), [Python in Action](https://ngte-pl.gitbook.io/i/python/python), [Rust in Action](https://ngte-pl.gitbook.io/i/rust/rust)
 
-- 软件工程、模式与架构：《[编程范式与设计模式](https://ngte-se.gitbook.io/i/)》、《[数据结构与算法](https://ngte-se.gitbook.io/i/)》、《[软件架构设计](https://ngte-se.gitbook.io/i/)》、《[整洁与重构](https://ngte-se.gitbook.io/i/)》、《[研发方式与工具](https://ngte-se.gitbook.io/i/)》
+- Software Engineering, Patterns & Architecture: [Programming Paradigms & Design Patterns](https://ngte-se.gitbook.io/i/), [Data Structures & Algorithms](https://ngte-se.gitbook.io/i/), [Software Architecture Design](https://ngte-se.gitbook.io/i/), [Clean Code & Refactoring](https://ngte-se.gitbook.io/i/), [Engineering Practices & Tools](https://ngte-se.gitbook.io/i/)
 
-* Web 与大前端：《[现代 Web 开发基础与工程实践](https://ngte-web.gitbook.io/i/)》、《[数据可视化](https://ngte-fe.gitbook.io/i/)》、《[iOS](https://ngte-fe.gitbook.io/i/)》、《[Android](https://ngte-fe.gitbook.io/i/)》、《[混合开发与跨端应用](https://ngte-fe.gitbook.io/i/)》
+- Web & Frontend: [Modern Web Development & Engineering](https://ngte-web.gitbook.io/i/), [Data Visualization](https://ngte-fe.gitbook.io/i/), [iOS](https://ngte-fe.gitbook.io/i/), [Android](https://ngte-fe.gitbook.io/i/), [Hybrid & Cross-Platform Apps](https://ngte-fe.gitbook.io/i/)
 
-* 服务端开发实践与工程架构：《[服务端基础](https://ngte-be.gitbook.io/i/)》、《[微服务与云原生](https://ngte-be.gitbook.io/i/)》、《[测试与高可用保障](https://ngte-be.gitbook.io/i/)》、《[DevOps](https://ngte-be.gitbook.io/i/)》、《[Node](https://ngte-be.gitbook.io/i/)》、《[Spring](https://ngte-be.gitbook.io/i/)》、《[信息安全与渗透测试](https://ngte-be.gitbook.io/i/)》
+- Backend Development & Engineering Architecture: [Backend Fundamentals](https://ngte-be.gitbook.io/i/), [Microservices & Cloud Native](https://ngte-be.gitbook.io/i/), [Testing & High Availability](https://ngte-be.gitbook.io/i/), [DevOps](https://ngte-be.gitbook.io/i/), [Node](https://ngte-be.gitbook.io/i/), [Spring](https://ngte-be.gitbook.io/i/), [Information Security & Penetration Testing](https://ngte-be.gitbook.io/i/)
 
-* 分布式基础架构：《[分布式系统](https://ngte-infras.gitbook.io/i/)》、《[分布式计算](https://ngte-infras.gitbook.io/i/)》、《[数据库](https://ngte-infras.gitbook.io/i/)》、《[网络](https://ngte-infras.gitbook.io/i/)》、《[虚拟化与编排](https://ngte-infras.gitbook.io/i/)》、《[云计算与大数据](https://ngte-infras.gitbook.io/i/)》、《[Linux 与操作系统](https://ngte-infras.gitbook.io/i/)》
+- Distributed Infrastructure: [Distributed Systems](https://ngte-infras.gitbook.io/i/), [Distributed Computing](https://ngte-infras.gitbook.io/i/), [Databases](https://ngte-infras.gitbook.io/i/), [Networking](https://ngte-infras.gitbook.io/i/), [Virtualization & Orchestration](https://ngte-infras.gitbook.io/i/), [Cloud Computing & Big Data](https://ngte-infras.gitbook.io/i/), [Linux & Operating Systems](https://ngte-infras.gitbook.io/i/)
 
-* 数据科学，人工智能与深度学习：《[数理统计](https://ngte-aidl.gitbook.io/i/)》、《[数据分析](https://ngte-aidl.gitbook.io/i/)》、《[机器学习](https://ngte-aidl.gitbook.io/i/)》、《[深度学习](https://ngte-aidl.gitbook.io/i/)》、《[自然语言处理](https://ngte-aidl.gitbook.io/i/)》、《[工具与工程化](https://ngte-aidl.gitbook.io/i/)》、《[行业应用](https://ngte-aidl.gitbook.io/i/)》
+- Data Science, AI & Deep Learning: [Probability & Statistics](https://ngte-aidl.gitbook.io/i/), [Data Analysis](https://ngte-aidl.gitbook.io/i/), [Machine Learning](https://ngte-aidl.gitbook.io/i/), [Deep Learning](https://ngte-aidl.gitbook.io/i/), [Natural Language Processing](https://ngte-aidl.gitbook.io/i/), [Tools & Engineering](https://ngte-aidl.gitbook.io/i/), [Industry Applications](https://ngte-aidl.gitbook.io/i/)
 
-* 产品设计与用户体验：《[产品设计](https://ngte-pd.gitbook.io/i/)》、《[交互体验](https://ngte-pd.gitbook.io/i/)》、《[项目管理](https://ngte-pd.gitbook.io/i/)》
+- Product Design & User Experience: [Product Design](https://ngte-pd.gitbook.io/i/), [Interaction Design](https://ngte-pd.gitbook.io/i/), [Project Management](https://ngte-pd.gitbook.io/i/)
 
-* 行业应用：《[行业迷思](https://github.com/wx-chevalier/Business-Series)》、《[功能域](https://github.com/wx-chevalier/Business-Series)》、《[电子商务](https://github.com/wx-chevalier/Business-Series)》、《[智能制造](https://github.com/wx-chevalier/Business-Series)》
+- Industry Applications: [Industry Myths](https://github.com/wx-chevalier/Business-Series), [Functional Domains](https://github.com/wx-chevalier/Business-Series), [E-Commerce](https://github.com/wx-chevalier/Business-Series), [Smart Manufacturing](https://github.com/wx-chevalier/Business-Series)
 
-此外，你还可前往 [xCompass](https://wx-chevalier.github.io/home/#/search) 交互式地检索、查找需要的文章/链接/书籍/课程；或者在 [MATRIX 文章与代码索引矩阵](https://github.com/wx-chevalier/Developer-Zero-To-Mastery)中查看文章与项目源代码等更详细的目录导航信息。最后，你也可以关注微信公众号：『**某熊的技术之路**』以获取最新资讯。
+Additionally, you can visit [xCompass](https://wx-chevalier.github.io/home/#/search) to interactively search and browse articles, links, books, and courses, or check the [MATRIX Article & Code Index](https://github.com/wx-chevalier/Developer-Zero-To-Mastery) for more detailed navigation to articles and source code. You can also follow the WeChat Official Account: **Chevalier's Tech Path** for the latest updates.
 
 # About
 
 ![default](https://i.postimg.cc/y1QXgJ6f/image.png)
 
-> 加密文件的解压密码为：wx-coder
+> Extraction password for encrypted archives: `wx-coder`
 
-## Credits | 参考
+## Credits
 
 - [Freely available programming books](https://github.com/EbookFoundation/free-programming-books): List of Free Learning Resources
 
-- [免费的编程中文书籍索引](https://github.com/justjavac/free-programming-books-zh_CN)
+- [Index of Free Chinese Programming Books](https://github.com/justjavac/free-programming-books-zh_CN)
 
 - [pdfs](https://github.com/tpn/pdfs): A veritable mish-mash of technically-oriented PDFs I've collected over the years. All content copyright the respective author(s).
 
-- [books](https://github.com/yuanliangding/books): 没时间写博客了，把读过的一些书分享出来给大家。这个库会持续不断的更新。并且每次只提交一本书，会在提交注释中附加对书的评论。
+- [books](https://github.com/yuanliangding/books): No time to write blog posts anymore, so I'm sharing some books I've read with everyone. This repository will be updated continuously, committing one book at a time with book notes in the commit messages.
 
 - [Premium eBook free for Geeks](https://github.com/arpitjindal97/technology_books): This repository contains ebooks for most of the technology stacks.
 
